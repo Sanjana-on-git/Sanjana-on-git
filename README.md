@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">
-  Let’s connect—coffee’s on me. ☕💬
+  Have a project, Let's discuss! ☕💬
 </h1>
 
 <p align="center">
